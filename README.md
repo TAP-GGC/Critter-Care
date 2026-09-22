@@ -57,9 +57,8 @@ You can select from a range of audiences or a single auidience. Examples:
 
 ## :mortar_board: Advisors
 <!-- name of the two professors overseeing your TAP class -->
-* Dr. John Doe
-* Dr. Jane Doe
-
+* Dr. Anca Doloc Mihu
+* Dr. Cindy Robertson
 
 ## :page_with_curl: Project Description
 A more thorough description of your project. Not a full walkthrough, but describe the different sections of your project and the gist of what participants will be doing when interacting with it and what they'll learn.
