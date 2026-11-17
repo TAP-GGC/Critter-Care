@@ -4,7 +4,7 @@
 <p align="center">
   <img alt="Template Logo" src="media/logos/Critter Care Transparent Logo.png" width="" height="350" />
   <h1 align="center">Critter Care: Teaching Programming Through an Interactive Pet Game</h1>
-  <p align="center">A project for ... by team ... </p>
+  <p align="center">A project for Taps by team Pixel Knights </p>
 </p>
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
@@ -44,12 +44,12 @@ You can select from a range of audiences or a single auidience. Examples:
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
-## :pencil2: Team: Team Name
+## :pencil2: Team: Pixel Knights
 
 <!-- Use the team photo of your choice once youve uploaded it to the team photo folder within the media folder -->
 <img alt="art featuring batman, wonder woman, and superman" src = "media/team photos/Team Photo.JPG" width="" height="300">
 
-> (From left to right: Batman,  Wonder Woman, Superman.)
+> (Put Names)
 <!-- replace with full names of your team members -->
 
 * Team Member Ivy Trimble
