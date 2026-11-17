@@ -53,7 +53,6 @@ You can select from a range of audiences or a single auidience. Examples:
 * Team Member Ivy Trimble
 * Team Member Brian Phun
 * Team Member Mohammed Islam
-* Team Member 4
 
 ## :mortar_board: Advisors
 <!-- name of the two professors overseeing your TAP class -->
@@ -61,7 +60,7 @@ You can select from a range of audiences or a single auidience. Examples:
 * Dr. Cindy Robertson
 
 ## :page_with_curl: Project Description
-A more thorough description of your project. Not a full walkthrough, but describe the different sections of your project and the gist of what participants will be doing when interacting with it and what they'll learn.
+Critter Care is A digital pet care simulation game designed to help people new to coding and programming learn different terms through mini-games and dialogue while interacting with their personal pet! It teaches terms such as Boolean logic, if-then-else conditionals, loops, variables, and cause & effect/input-output logic, while keeping the learning active and engaging throughout the game!
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
