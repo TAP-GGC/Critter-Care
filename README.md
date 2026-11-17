@@ -9,7 +9,8 @@
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
 ## :loudspeaker: About
-The objective of the workshop is  ...
+Critter Care is an educational game for people with little or no programming experience. The target audience includes children and Teenagers, who may be interested in coding or technology but do not know where to start. The purpose of this game is to make programming feel less difficult and more approachable. Instead of teaching coding only through lectures or written examples, Critter Care teaches basic programming concepts through a virtual pet game. Players take care of a Critter while learning how programming ideas affect what happens in the game. The goal is to help players gain an interest in programming and understand that coding is something they can learn, even if they have no previous experience.
+
 <!-- You can look at other TAP projects if you need a better idea of how to describe your workshops objectives -->
 
 This workshop has participants do ...
