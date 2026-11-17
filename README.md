@@ -40,7 +40,6 @@ You can select from a range of audiences or a single auidience. Examples:
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
 [Commercial Video](https://github.com/TAP-GGC/Critter-Care/blob/main/media/videos/Critter_Care_Commerical.mp4)
-<video src="https://github.com/TAP-GGC/Critter-Care/blob/main/media/videos/Critter_Care%20_Commerical.mp4" controls width="100%"></video>
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
 
