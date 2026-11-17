@@ -46,9 +46,9 @@ You can select from a range of audiences or a single auidience. Examples:
 ## :pencil2: Team: Pixel Knights
 
 <!-- Use the team photo of your choice once youve uploaded it to the team photo folder within the media folder -->
-<img alt="art featuring batman, wonder woman, and superman" src = "media/team photos/Team Photo.JPG" width="" height="300">
+<img width="2048" height="922" alt="image" src="https://github.com/user-attachments/assets/11cff33f-7aea-45bd-9101-172a5081c336" />
 
-> (Put Names)
+> Mohammed Islam, Ivy Trimble, Brian Phun
 <!-- replace with full names of your team members -->
 
 * Team Member Ivy Trimble
