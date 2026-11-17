@@ -52,7 +52,7 @@ You can select from a range of audiences or a single auidience. Examples:
 
 * Team Member Ivy Trimble
 * Team Member Brian Phun
-* Team Member 3
+* Team Member Mohammed Islam
 * Team Member 4
 
 ## :mortar_board: Advisors
