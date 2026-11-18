@@ -97,7 +97,7 @@ If you're interested in more workshops that utilize Godot, check out [Fungi Fall
 * We chose Godot and GDScript because they are free, beginner-friendly, and provide the tools needed to create an interactive educational game. Godot also allows us to export Critter Care for browser play, making it easier for participants to access during workshops.
 
 <p align="center">
-<img src = "media/technology/block-based language.png" width ="400" height="200">
+<img src = "media/technology/gdscript code.png" width ="400" height="200">
 </p>
 
 ## Project Setup/Installation 
