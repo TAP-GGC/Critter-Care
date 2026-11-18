@@ -35,7 +35,7 @@ You can select from a range of audiences or a single auidience. Examples:
 * <b>Duration of Workshop:</b> 1 Hour
 * <b>Needed Materials:</b> Computer with an internet browser and internet connection
 * <b>Learning Outcomes:</b> The primary goal of Critter Care is to introduce participants to basic programming concepts, including variables, Boolean logic, conditionals, loops, and input/output. Participants learn how these concepts relate to interactions and activities within the game.
-* <b>Your Main Technology</b> Godot and GDScript. Godot is a free, open-source game engine used to create 2D and 3D games. GDScript is the programming language used to develop Critter Care.
+* <b>Your Main Technology:</b> Godot and GDScript. Godot is a free, open-source game engine used to create 2D and 3D games. GDScript is the programming language used to develop Critter Care.
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
@@ -69,32 +69,32 @@ Critter Care is a virtual pet simulation game designed to introduce beginners to
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-1. Team Member, Team Member, Team Member, John Doe, Jane Doe. "A Real Fake Workshop", Fake Event, April 1, 2024, Georgia Gwinnett College.  
+1. Ivy Trimble, Brian Phun, Mohammed Islam, Anca Doloc Mihu, Cindy Robertson. "Critter Care: Teaching Programming Through an Interactive Pet Game", CCSC Southeastern Conference — Student Research Contest, October 23–24, 2026, East Tennessee State University, Johnson City, Tennessee.
 
 ## :open_hands: Outreach
-<i>List the outreach events your team has participated in. </i>
+<!-- List the outreach events your team has participated in. -->
 
-Example:
-
-1. <b>TAP Expo</b>,October 1, 2026, Georgia Gwinnett College: Our team presented Critter Care to college students and faculty. We demonstrated the game and explained how it introduces beginners to programming through interactive gameplay.
-2. <b>Super Saturday Series </b>, October 17, 2026, Georgia Gwinnett College: Our team led an interactive workshop for middle school students. Participants explored Critter Care, played educational activities, and learned basic programming concepts. We answered questions and guided students through the activities.
-3. <b>Super Saturday Series</b>, October 23–24, 2026 East Tennessee State University: Our project was presented during the Student Research Contest. We introduced Critter Care and explained how the game aims to make programming more approachable for beginners.
+1. <b>TAP Expo</b>, October 1, 2026, Georgia Gwinnett College: Our team presented Critter Care to college students and faculty. We demonstrated the game and explained how it introduces beginners to programming through interactive gameplay.
+2. <b>Super Saturday Series</b>, October 17, 2026, Georgia Gwinnett College: Our team led an interactive workshop for middle school students. Participants explored Critter Care, played educational activities, and learned basic programming concepts. We answered questions and guided students through the activities.
+3. <b>CCSC Southeastern Conference</b>, October 23–24, 2026 East Tennessee State University: Our project was presented during the Student Research Contest. We introduced Critter Care and explained how the game aims to make programming more approachable for beginners.
 
 ## :mag_right: Similar Projects
-<i>Use this section to link to a project done in the TAP program that is related in some way to your own. This can be a sister project done during your TAP semester or a TAP project done in the past. Example: </i> 
+<!-- Use this section to link to a project done in the TAP program that is related in some way to your own. This can be a sister project done during your TAP semester or a TAP project done in the past. Example: -->
 
-If you're interested in more workshops that utilize Scratch, check out [Space Mechanic](https://github.com/TAP-GGC/NinjaTurtles)!
+If you're interested in more workshops that utilize Godot, check out [Fungi Falls](https://github.com/TAP-GGC/fungi-falls)!
 
 ## :computer: Technology
-<i> Replace Scratch with whatever technology you're using and make sure to have a logo of that technology uploaded to the technology folder within the media folder. </i>
+<!-- Replace Scratch with whatever technology you're using and make sure to have a logo of that technology uploaded to the technology folder within the media folder. -->
 <!-- be sure to use the alt text feature in case anybody viewing your repo is using  screen reader! you want your workshop to be as accessible as possible -->
 <p align="center">
-  <img alt="Scratch Logo" src = "media/technology/scratch logo.png" width="200" height="200"/>
+  <img alt="Godot Logo" src = "media/technology/godot logo.png" width="200" height="200"/>
 </p>
 
-* [Scratch](https://scratch.mit.edu/) is a block-based programming language developed by the MIT Media Lab as an education tool for children to learn computing in a fun and interactive way.
-* Scratch has drag-and-drop interfaces. Unlike text-based programming language like Java or C where you physically type every line of code, in Scratch, you can drag and drop pre-made codes and organize them into an algorithm. It's like solving a jigsaw puzzle!
-* Explain why your team chose this technology for this workshop.
+* [Godot Engine](https://godotengine.org/) is a free, open-source game engine used to create 2D and 3D games. Our team used Godot to develop Critter Care's virtual pet interactions, mini-games, customization features, and user interface.
+
+* [GDScript](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html) is a programming language designed specifically for Godot. We used GDScript to program the game's logic, including pet interactions, variables, conditions, loops, and mini-game mechanics.
+
+* We chose Godot and GDScript because they are free, beginner-friendly, and provide the tools needed to create an interactive educational game. Godot also allows us to export Critter Care for browser play, making it easier for participants to access during workshops.
 
 <p align="center">
 <img src = "media/technology/block-based language.png" width ="400" height="200">
