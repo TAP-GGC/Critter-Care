@@ -4,7 +4,7 @@
 <p align="center">
   <img alt="Template Logo" src="media/logos/Critter Care Transparent Logo.png" width="" height="350" />
   <h1 align="center">Critter Care: Teaching Programming Through an Interactive Pet Game</h1>
-  <p align="center">A project for Taps by team Pixel Knights </p>
+  <p align="center">Project created by Team Pixel Knights from TAP.</p>
 </p>
 <!-- the emojis are not set in stone! If you'd like you can remove them entirely or select your own from https://gist.github.com/rxaviers/7360908 you are welcome to -->
 
@@ -13,7 +13,7 @@ Critter Care is an educational game for people with little or no programming exp
 
 <!-- You can look at other TAP projects if you need a better idea of how to describe your workshops objectives -->
 
-This workshop has participants do ...
+During our workshop, participants interact with their Critter, explore the game's learning activities, and practice programming concepts through mini-games and quizzes.
 
 ## :bulb: Project Information
 <!-- 
@@ -30,12 +30,12 @@ You can select from a range of audiences or a single auidience. Examples:
     K-12
   You will be presenting most often to your peers who are taking introductory technology classes, so more often than not you should be including college in your target audience range. 
 -->
-* <b>Difficulty Level:</b> Choose your workshop difficulty (Beginner/Intermediate/Advanced)
-* <b>Target Audience:</b> K12 - Highschool
+* <b>Difficulty Level:</b> Beginner
+* <b>Target Audience:</b> K–12, primarily middle and high school students
 * <b>Duration of Workshop:</b> 1 Hour
-* <b>Needed Materials:</b> Computer and Internet Browser
-* <b>Learning Outcomes:</b> The primary goal of Critter-Care is to teach participants Basic Programing/Coding Terms
-* <b>Your Main Technology</b> Critter-Care was made on Go-Dot, though it is accessible through Itch.io for browser play and easy access. Godot Engine is a free, open-source 2D and 3D game framework with game logic programmed in GDScript.
+* <b>Needed Materials:</b> Computer with an internet browser and internet connection
+* <b>Learning Outcomes:</b> The primary goal of Critter Care is to introduce participants to basic programming concepts, including variables, Boolean logic, conditionals, loops, and input/output. Participants learn how these concepts relate to interactions and activities within the game.
+* <b>Your Main Technology</b> Godot and GDScript. Godot is a free, open-source game engine used to create 2D and 3D games. GDScript is the programming language used to develop Critter Care.
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
 <!-- Commercial Video stored in the Media folder will be linked here -->
 
@@ -55,17 +55,17 @@ You can select from a range of audiences or a single auidience. Examples:
 > Mohammed Islam, Ivy Trimble, Brian Phun
 <!-- replace with full names of your team members -->
 
-* Team Member Ivy Trimble
-* Team Member Brian Phun
-* Team Member Mohammed Islam
-
+* Mohammed Islam
+* Ivy Trimble
+* Brian Phun
+  
 ## :mortar_board: Advisors
 <!-- name of the two professors overseeing your TAP class -->
 * Dr. Anca Doloc Mihu
 * Dr. Cindy Robertson
 
 ## :page_with_curl: Project Description
-Critter Care is A digital pet care simulation game designed to help people new to coding and programming learn different terms through mini-games and dialogue while interacting with their personal pet! It teaches terms such as Boolean logic, if-then-else conditionals, loops, variables, and cause & effect/input-output logic, while keeping the learning active and engaging throughout the game!
+Critter Care is a virtual pet simulation game designed to introduce beginners to programming through interactive gameplay. Players care for their Critter by feeding it, playing with it, and maintaining its happiness and fullness. By combining virtual pet gameplay with educational activities, Critter Care makes learning programming more engaging and approachable for beginners.
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
@@ -76,8 +76,9 @@ Critter Care is A digital pet care simulation game designed to help people new t
 
 Example:
 
-1. <b>TAP Expo</b>, April 1, 2021, Georgia Gwinnett College: to promote the IT field and encourage college students to sign up for TAP.
-2. <b>Class Workshops</b>, April 13-15, 2021, Georgia Gwinnett College: to promote the IT field to non-IT students.
+1. <b>TAP Expo</b>,October 1, 2026, Georgia Gwinnett College: Our team presented Critter Care to college students and faculty. We demonstrated the game and explained how it introduces beginners to programming through interactive gameplay.
+2. <b>Super Saturday Series </b>, October 17, 2026, Georgia Gwinnett College: Our team led an interactive workshop for middle school students. Participants explored Critter Care, played educational activities, and learned basic programming concepts. We answered questions and guided students through the activities.
+3. <b>Super Saturday Series</b>, October 23–24, 2026 East Tennessee State University: Our project was presented during the Student Research Contest. We introduced Critter Care and explained how the game aims to make programming more approachable for beginners.
 
 ## :mag_right: Similar Projects
 <i>Use this section to link to a project done in the TAP program that is related in some way to your own. This can be a sister project done during your TAP semester or a TAP project done in the past. Example: </i> 
