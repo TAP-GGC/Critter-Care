@@ -79,13 +79,16 @@ Ivy Trimble, Brian Phun, Mohammed Islam, Anca Doloc Mihu, and Cindy Robertson. �
 
 1. <b>TAP Expo</b>, October 1, 2026, Georgia Gwinnett College: Our team presented Critter Care to college students and faculty. We demonstrated the game and explained how it introduces beginners to programming through interactive gameplay.
 2. <b>Super Saturday Series</b>, October 17, 2026, Georgia Gwinnett College: Our team led an interactive workshop for middle school students. Participants explored Critter Care, played educational activities, and learned basic programming concepts. We answered questions and guided students through the activities.
--  [View the Super Saturday Series photo](media/class%20events/S3%20Event.png)
-3. <b>Class Workshops</b>, October 29, November 4, and November 5, 2026, Georgia Gwinnett College: introduced college students to programming concepts through Critter Care.
+  [View the Super Saturday Series photo](media/class%20events/S3%20Event.png)
+4. <b>Class Workshops</b>, October 29, November 4, and November 5, 2026, Georgia Gwinnett College: introduced college students to programming concepts through Critter Care.
 
 ## :mag_right: Similar Projects
 <!-- Use this section to link to a project done in the TAP program that is related in some way to your own. This can be a sister project done during your TAP semester or a TAP project done in the past. Example: -->
 
-If you're interested in more workshops that utilize Godot, check out [Fungi Falls](https://github.com/TAP-GGC/fungi-falls)!
+These TAP projects also use Godot:
+
+- [Fungi Falls](https://dev.tapggc.org/projects/2025/fall/fungifalls/) — a programming trivia and tower-building game.
+- [Double Slash](https://github.com/TAP-GGC/Double-Slash) — a combat game that teaches programming fundamentals.
 
 ## :computer: Technology
 <!-- Replace Scratch with whatever technology you're using and make sure to have a logo of that technology uploaded to the technology folder within the media folder. -->
