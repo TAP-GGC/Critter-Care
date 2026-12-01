@@ -117,13 +117,12 @@ If you're interested in more workshops that utilize Godot, check out [Fungi Fall
 6. Press **F5** or click the play button to run the game.
 
 ## Usage
-<i> Describe HOW to use your game. </i> 
-Example: 
-1. Press the Left arrow key to move to the left.
-2. Press the Right arrow key to move to the right.
-3. Press the Up arrow key to move up.
-4. Press the Down arrow key to move down.
-5. You may also replace the arrow keys with a Makey Makey. 
+
+1. Start the game and choose a name and appearance for your pet, or keep the default pet, Pip.
+2. Follow the tutorial to explore Pip's room.
+3. Use **Feed Critter** to feed your pet and **Style pet** to customize its appearance.
+4. Open **Games / Quizzes** to try activities such as Logic Lab, Picnic Catch, and Snack Jam.
+5. Visit **Knowledge** to review programming concepts and **Shop** to use in-game gold on accessories and decorations.
 
 ## Short Demo Instructions 
 [Demo Video on how to install and play our game](https://youtu.be/mA80Aa55t-U)
