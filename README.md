@@ -131,7 +131,7 @@ These TAP projects also use Godot:
 4. Open **Games / Quizzes** to try activities such as Logic Lab, Picnic Catch, and Snack Jam.
 5. Visit **Knowledge** to review programming concepts and **Shop** to use in-game gold on accessories and decorations.
 
-## Short Demo Instructions
+## Demo Instructions
 
 1. Open [Critter Care on itch.io](https://crittercare.itch.io/critter-care).
 2. Start the game and follow the tutorial.
@@ -145,4 +145,4 @@ These TAP projects also use Godot:
 ## Workshop Instructions 
 [Watch the Critter Care Workshop](https://ggcedu.sharepoint.com/sites/TAP-Fall2026Videos/_layouts/15/stream.aspx?id=%2Fsites%2FTAP%2DFall2026Videos%2FShared%20Documents%2Fpixel%2Dknights%2FCritter%20Care%20Teaching%20Intro%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E18b122c0%2Dae34%2D4021%2Dad53%2D774f2c697ac8)
 
-
+[View the Critter Care workshop slides](documents/workshop%20materials/Critter%20Care.pdf)
