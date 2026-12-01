@@ -100,22 +100,21 @@ If you're interested in more workshops that utilize Godot, check out [Fungi Fall
 <img src = "media/technology/gdscript code.png" width ="400" height="200">
 </p>
 
-## Project Setup/Installation 
-<i> This section is dedicated to linking to .md files in your documents/tutorial/ folder that will contain instructions on installation
+## Project Setup / Installation
 
-Your repo doesn't have to have every section used below. This is just an example so you can get an idea of what your own repo should look like</i>
+### Play online
 
-### Opening a blank Scratch page 
-[Click here to view instructions](/documents/tutorial%20materials/Opening%20a%20blank%20Scratch%20page.md)
+1. Open [Critter Care on itch.io](https://crittercare.itch.io/critter-care).
+2. Start the game and wait for it to load.
 
-[Video with Scratch instructions](https://youtu.be/v-GUbj7DMEE)
+### Run the project in Godot
 
-<!-- if your project uses scratch, you can reuse any of these instructions (be sure to include CS First alternatives) -->
-## CS First Installation Walkthrough
-[Click here to view instructions](/documents/tutorial%20materials/CS%20FIRST/CS%20First%20Walkthrough.md)
-
-### Getting to the game 
-[Click here to view instructions](/documents/tutorial%20materials/Getting%20to%20the%20Game.md)
+1. Install Godot 4.7.2.
+2. Download or clone this repository. If you download a ZIP, extract it first.
+3. Open the Godot Project Manager and click **Import**.
+4. Browse to `code/CritterCare/` and select `project.godot`.
+5. Click **Import & Edit** and wait for the assets to import.
+6. Press **F5** or click the play button to run the game.
 
 ## Usage
 <i> Describe HOW to use your game. </i> 
