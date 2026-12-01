@@ -124,8 +124,16 @@ If you're interested in more workshops that utilize Godot, check out [Fungi Fall
 4. Open **Games / Quizzes** to try activities such as Logic Lab, Picnic Catch, and Snack Jam.
 5. Visit **Knowledge** to review programming concepts and **Shop** to use in-game gold on accessories and decorations.
 
-## Short Demo Instructions 
-[Demo Video on how to install and play our game](https://youtu.be/mA80Aa55t-U)
+## Short Demo Instructions
+
+1. Open [Critter Care on itch.io](https://crittercare.itch.io/critter-care).
+2. Start the game and follow the tutorial.
+3. Feed or interact with Pip, then open **Games / Quizzes**.
+4. Try a Logic Lab activity or quiz to see how the game introduces programming concepts.
+
+[View the Critter Care source code](code/CritterCare/)
+
+[Watch the Critter Care commercial](media/videos/Critter_Care%20_Commerical.mp4)
 
 ## Workshop Instructions 
 [Click here to view workshop walkthrough pdf file](/documents/tutorial%20materials/Scratch%20Workshop%20Walkthrough.pdf)
