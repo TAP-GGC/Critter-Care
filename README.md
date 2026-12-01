@@ -136,8 +136,6 @@ If you're interested in more workshops that utilize Godot, check out [Fungi Fall
 [Watch the Critter Care commercial](media/videos/Critter_Care%20_Commerical.mp4)
 
 ## Workshop Instructions 
-[Click here to view workshop walkthrough pdf file](/documents/tutorial%20materials/Scratch%20Workshop%20Walkthrough.pdf)
-
-[Our Game Workshop Video](https://youtu.be/Mtsre0iMStM)
+[Watch the Critter Care Workshop](media/videos/Critter-Care-Teaching-Intro.mp4)
 
 
