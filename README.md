@@ -69,14 +69,14 @@ Critter Care is a virtual pet simulation game designed to introduce beginners to
 
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
-1. Ivy Trimble, Brian Phun, Mohammed Islam, Anca Doloc Mihu, Cindy Robertson. "Critter Care: Teaching Programming Through an Interactive Pet Game", CCSC Southeastern Conference — Student Research Contest, October 23–24, 2026, East Tennessee State University, Johnson City, Tennessee.
+1. Ivy Trimble, Brian Phun, Mohammed Islam, Anca Doloc Mihu, and Cindy Robertson. “Critter Care: Teaching Programming Through an Interactive Pet Game.” Consortium for Computing Sciences in Colleges: Southeastern (CCSC:SE 2026), Student Research Contest, October 23–24, 2026, East Tennessee State University, Johnson City, Tennessee.
 
 ## :open_hands: Outreach
 <!-- List the outreach events your team has participated in. -->
 
 1. <b>TAP Expo</b>, October 1, 2026, Georgia Gwinnett College: Our team presented Critter Care to college students and faculty. We demonstrated the game and explained how it introduces beginners to programming through interactive gameplay.
 2. <b>Super Saturday Series</b>, October 17, 2026, Georgia Gwinnett College: Our team led an interactive workshop for middle school students. Participants explored Critter Care, played educational activities, and learned basic programming concepts. We answered questions and guided students through the activities.
-3. <b>CCSC Southeastern Conference</b>, October 23–24, 2026 East Tennessee State University: Our project was presented during the Student Research Contest. We introduced Critter Care and explained how the game aims to make programming more approachable for beginners.
+3. <b>Class Workshops</b>, October 29, November 4, and November 5, 2026, Georgia Gwinnett College: introduced college students to programming concepts through Critter Care.
 
 ## :mag_right: Similar Projects
 <!-- Use this section to link to a project done in the TAP program that is related in some way to your own. This can be a sister project done during your TAP semester or a TAP project done in the past. Example: -->
