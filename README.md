@@ -70,6 +70,9 @@ Critter Care is a virtual pet simulation game designed to introduce beginners to
 ## :memo: Publications
 <!-- team members, then professors/advisors. "Name of Publication", event, month and day, year, Georgia Gwinnett College. -->
 1. Ivy Trimble, Brian Phun, Mohammed Islam, Anca Doloc Mihu, and Cindy Robertson. “Critter Care: Teaching Programming Through an Interactive Pet Game.” Consortium for Computing Sciences in Colleges: Southeastern (CCSC:SE 2026), Student Research Contest, October 23–24, 2026, East Tennessee State University, Johnson City, Tennessee.
+2. 
+[Read the conference abstract](documents/publications/Conference%20Abstract.docx)
+[View the Critter Care poster](documents/publications/Critter%20Care%20Poster.jpeg)
 
 ## :open_hands: Outreach
 <!-- List the outreach events your team has participated in. -->
