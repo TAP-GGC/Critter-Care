@@ -30,19 +30,18 @@ You can select from a range of audiences or a single auidience. Examples:
     K-12
   You will be presenting most often to your peers who are taking introductory technology classes, so more often than not you should be including college in your target audience range. 
 -->
-* <b>Difficulty Level:</b> Beginner
+* <b>Difficulty Level:</b> Beginner, Intermediate
 * <b>Target Audience:</b> K–12, primarily middle and high school students
 * <b>Duration of Workshop:</b> 1 Hour
 * <b>Needed Materials:</b> Computer with an internet browser and internet connection
 * <b>Learning Outcomes:</b> The primary goal of Critter Care is to introduce participants to basic programming concepts, including variables, Boolean logic, conditionals, loops, and input/output. Participants learn how these concepts relate to interactions and activities within the game.
 * <b>Your Main Technology:</b> Godot and GDScript. Godot is a free, open-source game engine used to create 2D and 3D games. GDScript is the programming language used to develop Critter Care.
 * [Technology Ambassador Program](https://tapggc.org/) <b>(TAP)</b> is a project-based class that provides a collaborative environment for students to work with their fellow classmates on a semester-long project using technologies of their choice. TAP strives to increase participation in IT through numerous outreach activities and workshops that are designed to showcase the creative and fun side of technology.
-<!-- Commercial Video stored in the Media folder will be linked here -->
+<!-- Commercial Video stored in the Media folder will be linked here [Commercial Video](https://github.com/user-attachments/assets/41472812-ec8f-4cb1-ab0b-240f93f20f74) -->
 
-[Commercial Video](https://github.com/user-attachments/assets/41472812-ec8f-4cb1-ab0b-240f93f20f74)
-
-
-
+### Commercial Video 
+Click the image below to watch a 30 second commercial for the project <br> <br>
+[<img align="center" src= "media/CritterCareCommercialImage.png" width="400" height="">](https://archive.org/details/critter-care-commercial-tap)
 
 
 <!-- videos can also be dragged and dropped into markdown files if you want them embedded -->
