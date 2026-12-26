@@ -60,7 +60,7 @@ Click the image below to watch a 30 second commercial for the project <br> <br>
   
 ## :mortar_board: Advisors
 <!-- name of the two professors overseeing your TAP class -->
-* Dr. Anca Doloc Mihu
+* Dr. Anca Doloc-Mihu
 * Dr. Cindy Robertson
 
 ## :page_with_curl: Project Description
@@ -68,7 +68,7 @@ Critter Care is a virtual pet simulation game designed to introduce beginners to
 
 ## :memo: Publications
 
-Ivy Trimble, Brian Phun, Mohammed Islam, Anca Doloc Mihu, and Cindy Robertson. “Critter Care: Teaching Programming Through an Interactive Pet Game.” Consortium for Computing Sciences in Colleges: Southeastern (CCSC:SE 2026), Student Research Contest, October 23–24, 2026, East Tennessee State University, Johnson City, Tennessee.
+Ivy Trimble, Brian Phun, Mohammed Islam, Anca Doloc Mihu, and Cindy Robertson. “Critter Care: Teaching Programming Through an Interactive Pet Game.” [Consortium for Computing Sciences in Colleges: Southeastern](https://www.ccsc.org/southeastern/conference.php?year=2026) (CCSC:SE 2026), October 23-24, 2026, East Tennessee State University, TN, USA.
 
 - [Read the conference abstract](documents/publications/Conference%20Abstract.pdf)
 - [View the Critter Care poster](documents/publications/Critter%20Care%20Poster.jpeg)
