@@ -139,9 +139,13 @@ These TAP projects also use Godot:
 
 [View the Critter Care source code](code/CritterCare/)
 
-[Watch the Critter Care commercial](media/videos/Critter_Care%20_Commerical.mp4)
+Click the image below to watch a demo for the project <br>
+[<img align="center" src= "media/CritterCareDemoImage.png" width="400" height="">](https://archive.org/details/critter-care-demo-tap)
 
 ## Workshop Instructions 
-[Watch the Critter Care Workshop](https://ggcedu.sharepoint.com/sites/TAP-Fall2026Videos/_layouts/15/stream.aspx?id=%2Fsites%2FTAP%2DFall2026Videos%2FShared%20Documents%2Fpixel%2Dknights%2FCritter%20Care%20Teaching%20Intro%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E18b122c0%2Dae34%2D4021%2Dad53%2D774f2c697ac8)
-
 [View the Critter Care workshop slides](documents/workshop%20materials/Critter%20Care.pdf)
+
+Workshop video: Click the image below to watch the workshop video for the project <br>
+[<img align="center" src= "media/CritterCareWorkshopImage.png" width="400" height="">](https://archive.org/details/critter-care-workshop-tap)
+
+
